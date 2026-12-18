@@ -1,27 +1,55 @@
-## Comprehensive Analysis of Messiaen's Modes of Limited Transposition: Usage and Influence in 20th and 21st Century Compositions
+# Listening guide: Messiaen’s modes and related pitch collections
 
-| Mode | Composers | Messiaen's Works | Other Composers' Works | Notes |
-|------|-----------|-------------------|------------------------|-------|
-| SECOND MODE<br>(Octatonic) | Claude Debussy<br><br>Igor Stravinsky<br><br> Béla Bartók<br><br> Alexander Scriabin<br><br> Olivier Messiaen<br><br> Bill Evans (Jazz)<br><br> Witold Lutosławski | Quatuor pour la fin du temps (1941): Used extensively, especially in "Danse de la fureur, pour les sept trompettes"<br><br> L'Ascension (1933): Organ version, particularly in "Transports de joie"<br><br> La Nativité du Seigneur (1935): In various movements, often combined with other modes<br><br> Visions de l'Amen (1943): Throughout, especially in "Amen des étoiles"<br>| Debussy: "Voiles" from Préludes, Book 1 (1910): Alternates with whole-tone scale; "Feux d'artifice" from Préludes, Book 2 (1913): In climactic sections<br><br> Stravinsky: The Firebird (1910): Used throughout, especially in "Infernal Dance"; Petrushka (1911): Forms the basis of the "Petrushka chord"; Symphony in Three Movements (1945): In harmonic structures<br><br> Bartók: String Quartet No. 1 (1909): Final movement; Mikrokosmos (1926-1939): Various pieces, e.g., No. 101 "Diminished Fifth"; Bluebeard's Castle (1911): In certain harmonic progressions<br><br> Scriabin: Sonata No. 6, Op. 62 (1911): Throughout; Sonata No. 7, Op. 64 "White Mass" (1911): In mystic harmonies<br><br> Bill Evans: "Nardis" (1958): In improvisations; "Time Remembered" (1962): As harmonic basis<br><br> Lutosławski: Symphony No. 3 (1983): In aleatoric sections | Most widely used mode outside of Messiaen's work. Often used to create a sense of tonal ambiguity or to generate complex harmonic structures. In jazz, it's sometimes called the "diminished scale" and is used for improvisation over diminished chords. Lutosławski's use in aleatoric music shows its versatility in more avant-garde contexts. |
-| |
-| FIRST MODE<br>(Whole-tone) | Claude Debussy<br><br> Maurice Ravel<br><br> Toru Takemitsu<br><br> Olivier Messiaen<br><br> Duke Ellington (Jazz)<br><br> Wayne Shorter (Jazz)<br><br> Charles Ives | Oiseaux exotiques (1956): Used to represent certain bird calls, particularly in piano cadenzas<br><br> Catalogue d'oiseaux (1956-1958): In various movements, e.g., "Le Loriot" for bird representations<br><br> Couleurs de la Cité Céleste (1963): Combined with other modes to create specific color associations<br><br> Des Canyons aux étoiles (1974): In "Bryce Canyon et les rochers rouge-orange" for geological depictions | Debussy: "Voiles" from Préludes, Book 1 (1910): Alternates with octatonic scale; La Mer (1905): In "Jeux de vagues" for water imagery; "Cloches à travers les feuilles" from Images, Book 2 (1907): For bell-like sonorities<br><br> Ravel: "Le Gibet" from Gaspard de la nuit (1908): Creates an eerie atmosphere; Daphnis et Chloé (1912): In certain dreamy sections<br><br> Takemitsu: Green (1967): Throughout orchestral texture; A Flock Descends into the Pentagonal Garden (1977): In harmonic structures<br><br> Ellington: "The Clothed Woman" (1947): In piano intro; "Lady of the Lavender Mist" (1947): In melodic lines<br><br> Shorter: "JuJu" (1964): In melody and harmony<br><br> Ives: "The Cage" from 114 Songs (1922): For text painting | Often used to create a dreamy, floating sensation or to represent water in impressionist music. In jazz, it's used for its ambiguous, tension-building qualities. Messiaen often used it to represent light or certain bird calls. Ives' use shows its application in early 20th-century American modernism. |
-| |
-| THIRD MODE | Olivier Messiaen<br><br> Alexander Scriabin<br><br> Alban Berg<br><br> Béla Bartók<br><br> Karol Szymanowski | Turangalîla-Symphonie (1946-48): Throughout, especially in the "statue" theme<br><br> La Transfiguration de Notre Seigneur Jésus-Christ (1965-69): In various movements, often representing divine love<br><br> Méditations sur le Mystère de la Sainte Trinité (1969): In organ harmonies representing the Trinity<br><br> Éclairs sur l'Au-delà... (1988-92): In "Les élus marqués du sceau" | Scriabin: Prometheus: The Poem of Fire (1910): In the "mystic chord"; Piano Sonata No. 6 (1911): Throughout<br><br> Berg: Wozzeck (1922): Act III, Scene 4; Violin Concerto (1935): In combination with other techniques<br><br> Bartók: String Quartet No. 4 (1928): In certain passages, especially 2nd movement<br><br> Szymanowski: Symphony No. 3 "Song of the Night" (1914-16): In mystical, nocturnal sections | Less common than modes 1 and 2, but still used by several composers. Messiaen used it extensively, often to represent divine love or transcendence. Scriabin used it as part of his later harmonic language. Berg and Bartók's use shows its integration into early atonal and modernist styles. Szymanowski's application demonstrates its effectiveness in creating mystical atmospheres. |
-| |
-| SIXTH MODE | Olivier Messiaen<br><br> Pierre Boulez<br><br> Toru Takemitsu<br>v George Benjamin | La Nativité du Seigneur (1935): Various movements, especially "Les Mages"<br>- Des Canyons aux étoiles (1971-74): In "Bryce Canyon et les rochers rouge-orange"<br><br> Saint François d'Assise (1975-83): In scenes depicting nature and divine presence | Boulez: Structures I (1952): As part of serial composition; Le Marteau sans maître (1955): In certain sections<br><br> Takemitsu: Quotation of Dream (1991): Subtly incorporated<br><br> Benjamin: At First Light (1982): In harmonic structures | Used extensively by Messiaen, often to represent certain colors or geological formations. In post-war avant-garde music, it was sometimes used as part of complex serial structures. Benjamin's use shows its continued relevance in late 20th-century compositions. |
-| |
-| FOURTH MODE | Olivier Messiaen<br><br> George Crumb<br><br> Henri Dutilleux<br><br> Thomas Adès | Vingt regards sur l'enfant-Jésus (1944): In various movements, e.g., "Regard de l'Esprit de joie"<br><br> Chronochromie (1960): Throughout, often in combination with other modes<br><br> La Ville d'En-haut (1987): In brass fanfares | Crumb: Ancient Voices of Children (1970): Intermittently; Black Angels (1970): In certain movements<br>- Dutilleux: Métaboles (1964): In certain passages, especially "Obsessionnel"<br><br> Adès: The Tempest (2004): In certain harmonic progressions | Less common outside of Messiaen's work. When used by other composers, it's often employed for its unique intervallic structure to create specific harmonic colors. Adès' use in opera demonstrates its potential for dramatic expression. |
-| |
-| FIFTH MODE | Olivier Messiaen<br><br> Toru Takemitsu<br><br> Per Nørgård<br><br> Magnus Lindberg | Couleurs de la Cité Céleste (1963): Throughout, for specific color representations<br><br> Sept Haïkaï (1962): In "Gagaku", inspired by Japanese music<br><br> Un vitrail et des oiseaux (1986): In bird song representations | Takemitsu: Rain Tree Sketch II (1992): Subtly incorporated; A String Around Autumn (1989): In harmonic structures<br><br> Nørgård: Symphony No. 3 (1975): In certain sections, as part of his "infinity series"<br><br> Lindberg: Kraft (1985): In complex textural passages | Primarily used by Messiaen, often to represent specific colors in his synesthetic approach to composition. When used by other composers, it's typically employed sparingly for its distinctive sound. Nørgård and Lindberg's use shows its application in Nordic avant-garde music. |
-| |
-| SEVENTH MODE | Olivier Messiaen<br><br> Tristan Murail<br><br> Kaija Saariaho | Et exspecto resurrectionem mortuorum (1964): In combination with other modes<br><br> Éclairs sur l'Au-delà... (1988-92): In certain movements, especially "Les étoiles et la gloire"<br><br> Un sourire (1989): In melodic and harmonic structures | Murail: Territoires de l'Oubli (1977): As part of spectral techniques<br><br> Saariaho: L'Amour de Loin (2000): In certain harmonic progressions | The least used of Messiaen's modes outside of his own work. Its complexity makes it challenging to use systematically, but it appears in some spectral music as part of complex harmonic structures. Saariaho's use in opera shows its potential for creating unique timbral colors in vocal music. |
+A passage can use the same pitches as one of Messiaen’s modes without the composer having learned it from Messiaen. Some examples below predate his treatise. Listen for three different things: a whole scale, a chord that fits inside a scale, and a change from one collection to another.
 
+## Three listening examples
 
-The table presents a comprehensive overview of Olivier Messiaen's Modes of Limited Transposition and their usage in classical and jazz compositions. It is organized by mode, numbered from 1 to 7, with Mode 2 (the octatonic scale) and Mode 1 (the whole-tone scale) listed first due to their more widespread use outside of Messiaen's own work. For each mode, the table provides five columns of information: 
-- the mode number, 
-- a list of notable composers who have used the mode, 
-- specific works by Messiaen that prominently feature the mode, 
-- works by other composers that utilize the mode, and 
-- general notes on the mode's characteristics and significance. 
+### Debussy — *Voiles*, Préludes, Book I
 
-The "Messiaen's Works" and "Other Composers' Works" columns include composition dates and details on how each mode is employed within specific pieces, offering a chronological perspective on the modes' adoption and development. This structure allows for a side-by-side comparison of Messiaen's use of his own modes with their application by other composers across various musical periods and styles, from early 20th-century impressionism to contemporary classical and jazz.
+Listen for the change at measure 42. Measures 1–41 and 48–64 use the whole-tone collection (Mode 1). The six measures in between use the black-key **pentatonic** collection, not an octatonic scale.
+
+**Try it in REAPER:** play C, D, E, F♯, G♯, A♯, then switch to D♭, E♭, G♭, A♭, B♭. Which pitches can you hold across the change?
+
+Source: [José Rodríguez Alvira, analysis of *Voiles*](https://www.teoria.com/en/articles/2020/debussy-preludes/02/index.php).
+
+### Stravinsky — *Petrushka*, second tableau
+
+The Petrushka chord combines C major (C, E, G) with F♯ major (F♯, A♯, C♯). Compare those notes with C Mode 2.1:
+
+```text
+Mode 2.1:        C  C♯  D♯  E  F♯  G  A  A♯
+Two triads:      C  C♯      E  F♯  G     A♯
+```
+
+All six notes fit, but the chord alone doesn't state the entire mode. Try alternating the two triads, then playing them together. Listen for the two major chords even when you hear one combined sonority.
+
+Source: [Stefanie Acevedo and Toby W. Rush, *Simultaneity*, figure 2](https://tobyrush.com/book/text/twc/twc07.html), measures 33–34 of the second tableau.
+
+### Scriabin — the Mystic Chord and the acoustic scale
+
+The Mystic Chord is not a definition of Mode 3. Vasilis Kallis analyses Scriabin’s music through the relationship between the acoustic and octatonic collections, among others. Compare the two on C:
+
+| Collection | Notes |
+|---|---|
+| Acoustic | C, D, E, F♯, G, A, B♭ |
+| Octatonic (Mode 2.1) | C, D♭, E♭, E, F♯, G, A, B♭ |
+
+Hold C, E, F♯ and B♭. Alternate D with the pair D♭ and E♭. This is a listening exercise, not a transcription of a score.
+
+Source: [Vasilis Kallis, *Principles of Pitch Organization in Scriabin’s Early Post-tonal Period*](https://mtosmt.org/issues/mto.08.14.3/mto.08.14.3.kallis.html), *Music Theory Online* 14.3.
+
+## Further listening: research notes, not confirmed attributions
+
+The [original repertoire notes](https://github.com/solyarisoftware/Olivier-Messiaen-Modes/blob/f9e47a8d2f9b9c140c8d493f5ba88ac31519f7c3/usage_and_influences.md) proposed many more connections. The following works are prompts for study. **The mode in each row is a question to investigate**, not a claim about a whole piece, a composer’s intentions or historical influence.
+
+| Mode to investigate | Messiaen | Other listening suggestions |
+|---|---|---|
+| 1 | *Oiseaux exotiques*; *Catalogue d’oiseaux*; *Couleurs de la Cité céleste*; *Des canyons aux étoiles…* | Debussy: *La Mer*, *Cloches à travers les feuilles*; Ravel: *Le Gibet*, *Daphnis et Chloé*; Takemitsu: *Green*, *A Flock Descends into the Pentagonal Garden*; Ellington: *The Clothed Woman*, *Lady of the Lavender Mist*; Shorter: *JuJu*; Ives: *The Cage* |
+| 2 | *Quatuor pour la fin du temps*; *L’Ascension*; *La Nativité du Seigneur*; *Visions de l’Amen* | Debussy: *Feux d’artifice*; Stravinsky: *The Firebird*, *Symphony in Three Movements*; Bartók: String Quartet No. 1, *Mikrokosmos*, *Bluebeard’s Castle*; Scriabin: Piano Sonatas Nos. 6 and 7; Bill Evans recordings of *Nardis* and *Time Remembered*; Lutosławski: Symphony No. 3 |
+| 3 | *Turangalîla-Symphonie*; *La Transfiguration de Notre Seigneur Jésus-Christ*; *Méditations sur le mystère de la Sainte Trinité*; *Éclairs sur l’Au-Delà…* | Scriabin: *Prometheus*, Piano Sonata No. 6; Berg: *Wozzeck*, Violin Concerto; Bartók: String Quartet No. 4; Szymanowski: Symphony No. 3 |
+| 4 | *Vingt Regards sur l’Enfant-Jésus*; *Chronochromie*; *La Ville d’en haut* | Crumb: *Ancient Voices of Children*, *Black Angels*; Dutilleux: *Métaboles*; Adès: *The Tempest* |
+| 5 | *Couleurs de la Cité céleste*; *Sept Haïkaï*; *Un vitrail et des oiseaux* | Takemitsu: *Rain Tree Sketch II*, *A String Around Autumn*; Nørgård: Symphony No. 3; Lindberg: *Kraft* |
+| 6 | *La Nativité du Seigneur*; *Des canyons aux étoiles…*; *Saint François d’Assise* | Boulez: *Structures I*, *Le Marteau sans maître*; Takemitsu: *Quotation of Dream*; Benjamin: *At First Light* |
+| 7 | *Et exspecto resurrectionem mortuorum*; *Éclairs sur l’Au-Delà…*; *Un sourire* | Murail: *Territoires de l’oubli*; Saariaho: *L’Amour de loin* |
+
+To contribute an example, identify the movement and measures or a timestamp in a specific recording. List the sounding notes, compare them with the [mode tables](README.md) at the appropriate root, and note any missing or extra pitches. Link to the score or analysis where possible.

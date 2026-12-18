@@ -1,22 +1,31 @@
 # Olivier Messiaen Modes
 
-This repository contains:
-- The [Olivier-Messiaen-Modes.reascale](Olivier-Messiaen-Modes.reascale) REAPER .reascale file I created, which enables Olivier Messiaen's Modes of Limited Transposition in the [REAPER](https://www.reaper.fm/) DAW.
-- Some general [recording and editing](recording_and_editing.md) tips and tricks, including how to enable key snapping (to a selected scale, e.g., a Messiaen mode) when playing or editing MIDI notes.
+Play and edit Olivier Messiaen's seven modes of limited transposition in [REAPER](https://www.reaper.fm/). Both formats below contain the same **22 distinct rotations**. You only need the files for the tool you use.
 
-- How to enable [chords in modes](chords_in_modes.md) in a .reascale file (that's a work in progress / to be completed).
+## Start here: editing or playing live?
 
-![](img/screenshot.png)
+A **`.reascale`** file puts the whole collection in one menu. The **`ix_scales`** folder holds separate text files for the MIDI effect that can silence out-of-scale keys. The file defines the allowed pitches; the tool decides what happens when you play or draw a note outside the scale.
+
+| To… | Use | Files |
+|---|---|---|
+| Snap notes while editing in the MIDI Editor | Key Snap | [Olivier-Messiaen-Modes.reascale](Olivier-Messiaen-Modes.reascale) |
+| Move incoming notes into the scale as you play | ReaControlMIDI → Snap to scale | The same `.reascale` file |
+| Silence out-of-scale keys (**Block**) or redirect them to nearby pitches (**Remap**) | JS: MIDI Snap To Key | [ix_scales](ix_scales/) — one `.txt` per rotation |
+
+**Try C and Mode 2.1.** In the piano roll, load the `.reascale` file and enable Key Snap. On a keyboard, put JS: MIDI Snap To Key before your instrument and select the `2.1` text file. Play C♯ and then D: **Block** gives you one attack, **Remap** gives you C♯ twice. The editor does not filter live input or sync its settings with the effect.
+
+[Playing and recording](recording_and_editing.md) · [Make your own scale](reascale_format.md) · [Harp glissandi](harp_glissandi.md) · [Changelog](CHANGELOG.md)
+
+**Updating an older installation?** Replace the `.reascale` file and the `6.4` IX file if you use them. See the [update instructions](CHANGELOG.md#updating-your-reaper-files).
+
+![Messiaen modes in the REAPER MIDI Editor](img/screenshot.png)
 
 
 ## Olivier Messiaen's 7 Modes of Limited Transposition
 
-Olivier Messiaen’s "modes of limited transposition" are a set of seven symmetrical musical scales, characterized by their repetition of interval groups and their limited number of transpositions due to internal symmetry. 
+In *The Technique of My Musical Language*, Olivier Messiaen describes seven scales built from repeating groups of intervals. Their symmetry limits how many different pitch sets you can get by moving the entire scale up or down. Try moving a whole-tone scale up two semitones: you land on the same set of notes.
 
-Each mode consists of several symmetrical groups, where the last note of one group overlaps with the first note of the next, and after a certain number of chromatic transpositions, the mode’s notes repeat. For example, the whole-tone scale (Mode 1) allows only two transpositions, while Mode 7 allows six. Messiaen identified seven modes in his book *The Technique of My Musical Language*,  although he only used four in practice: Modes 2, 3, 4, and 6. 
-
-These modes are constructed using the tempered semitone as the smallest interval and have been expanded upon by later theorists, who have found additional modes fitting Messiaen's criteria. 
-Their unique structure has had a significant influence on 20th-century music and remains an important area of study.
+The descriptions below suggest sounds to explore, not fixed meanings for each mode. For examples from the repertoire, see the [listening guide](usage_and_influences.md).
 
 
 ### Naming Conventions
@@ -25,10 +34,21 @@ Their unique structure has had a significant influence on 20th-century music and
 A key feature of each mode is its ability to be "shifted" or rotated, creating new interval patterns while maintaining the essential character of the mode. The number of unique shifts within each mode varies, ranging from 1 to 5.  
 For example, consider Mode 2:  
 - In this mode, the *root position* has the following sequence of intervals (in semitones): 1 2 1 2 1 2 1 2. I refer to this as *2.1*.  
-- For the same mode, when rotating the sequence of intervals to the left, you get the *first rotation*: 2 1 2 1 2 1 2 1, which I also call *2.1*.
+- Rotate the sequence one place to the left to get the *first rotation*: 2 1 2 1 2 1 2 1. This is *2.2*. The second number counts positions starting at 1, not semitones of transposition.
 
 **Transposition**  
-In these modes, transposition refers to moving the entire scale to start on a different pitch. Due to their symmetrical nature, each mode has a limited number of transpositions (ranging from 2 to 6) before the pattern of intervals repeats, hence the name "Modes of Limited Transposition."
+Transposition shifts every pitch by the same number of semitones. The interval sequence stays the same. Because of symmetry, the **set of pitches within the octave** repeats after fewer than 12 shifts. For example, transposing Mode 2 by three semitones gives the original pitch set.
+
+| Mode | Repeating intervals (semitones) | Notes | Distinct rotations | Distinct transpositions |
+|---|---|---:|---:|---:|
+| 1 | `2` | 6 | 1 | 2 |
+| 2 | `1 2` | 8 | 2 | 3 |
+| 3 | `2 1 1` | 9 | 3 | 4 |
+| 4 | `1 1 3 1` | 8 | 4 | 6 |
+| 5 | `1 4 1` | 6 | 3 | 6 |
+| 6 | `2 2 1 1` | 8 | 4 | 6 |
+| 7 | `1 1 1 2 1` | 10 | 5 | 6 |
+| **Total** | | | **22** | **33** |
 
 **Truncation**  
 Truncation is a technique for creating new modes by systematically removing notes from an existing mode while preserving its symmetry and limited transposition properties. Modes 3 and 7 are not truncated modes themselves, but serve as parent modes for others:
@@ -120,7 +140,7 @@ Creates intensity and drama, often associated with a combination of grief and jo
 | 7.4     | `2 1 1 1 1 2 1 1 1 1`  | Third Rotation (left)  |
 | 7.5     | `1 1 1 1 2 1 1 1 1 2`  | Fourth Rotation (left) |
 
-### Olivier Messiaen's Modes Limited Transposition Quick Reference
+### Modes of limited transposition: quick reference
 
 | Mode | Id   | Intervals in Semitones  | Rotation                    |
 |:-----|:-----|:------------------------|:----------------------------|
@@ -148,16 +168,18 @@ Creates intensity and drama, often associated with a combination of grief and jo
 | 7    | 7.5  | `1 1 1 1 2 1 1 1 1 2`   | Fourth Rotation (left)       |
 
 
-> To understand how I created the .reascale file, see [reascale_format.md](reascale_format.md).
+## Validate the scale files
 
+Run `python3 validate_scales.py` from the repository root (Python 3.8+, no dependencies). The script derives each rotation from its repeating intervals and checks both files against the expected notes, not just against each other. It also checks the menu structure, labels, IX filenames and the current [degree numbering convention](reascale_format.md). It does not launch REAPER or test its Transpose command.
 
-## To do Tools
-- [Recording and editing](recording_and_editing.md)  
-  I explain in detail how to use snap to key when recording and editing a MIDI item.
+## Related guides
+- [Harp glissandi in Messiaen’s modes](harp_glissandi.md) — Which modes fit a single pedal setting? Try three MIDI examples and compare a harp glissando with a full octatonic run.
 
-- [Chords in modes](chords_in_modes.md)  
-  I listed which chords are possible for each mode, using the *Lokasenna Theory Helper* REAPER plugin. 
-  A possible future task is to add these (and other potential) chords to the .reascale file.
+- [Recording and editing](recording_and_editing.md) — Choose between Input FX and Track FX.
+- [Scale formats](reascale_format.md) — Build a scale by hand and compare two ways to label degrees.
+- [Chords in modes](chords_in_modes.md) — Explore chord suggestions from Lokasenna’s Theory Helper and check them against the scale.
+- [Chord formulas](chords.md) and [interval tables](intervals_table.md) — Translate between degrees and semitones.
+- [Listening guide](usage_and_influences.md) — Compare whole-tone and octatonic passages and explore further listening.
 
 
 ## References
@@ -169,18 +191,11 @@ Creates intensity and drama, often associated with a combination of grief and jo
   [![Rick Beato's introductory youtube video](https://img.youtube.com/vi/nCXxV7eDEPc/0.jpg)](https://www.youtube.com/watch?v=nCXxV7eDEPc)
 
 
-## Changelog
-
-- 2024-09-06: Version 0.1. First attempt, no shifts
-- 2024-09-15: Version 0.5. Scale names updated, all shifts (rotations) inserted for all modes
-- 2024-10-04: Updated recordng_and_editing doc explaining how to use `VST: ReaControlMIDI (Cockos)` to play & record snapping to selected mode. Minor correction in the README.
-
 ## 🙏 Status / How to contribute
 
-This project is work-in-progress proof-of-concept draft version.
+The scale files are checked against the interval patterns. The chord collection and the comparison of Transpose behaviour are works in progress.
 
-Any contribute or suggestion is welcome.
-For any proposal and issue, please submit here on github issues for bugs, suggestions, etc.
+Contributions and suggestions are welcome. Please [open an issue](https://github.com/solyarisoftware/Olivier-Messiaen-Modes/issues) with your REAPER version, root, rotation and the notes you expected to hear.
 You can also contact me via email (giorgio.robino@gmail.com).
 
 **IF YOU LIKE THE PROJECT, PLEASE ⭐️STAR THIS REPOSITORY TO SHOW YOUR SUPPORT!**
@@ -192,6 +207,6 @@ You can also contact me via email (giorgio.robino@gmail.com).
 Use it, change it, ship it; just keep the copyright notice. The `.reascale` file and the
 documents here are meant to be reused.
 
-[top](/#)
+[Back to top](#olivier-messiaen-modes)
 
 ---

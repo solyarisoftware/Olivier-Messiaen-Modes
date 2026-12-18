@@ -1,6 +1,10 @@
-# Intervals Tables
+# Interval tables
 
-## Increasing one half step at time
+Count semitones from a starting note. For example, from MIDI 60 (C), `+4` gives MIDI 64 (E) and `−4` gives MIDI 56 (A♭). Both spans are major thirds, in opposite directions.
+
+**Reading the columns:** `3−` (written `3-` below) lowers a major third by one semitone; `4+` raises a perfect fourth by one. In the last column, `2 + 1` means two whole tones **plus one semitone**, or five semitones in total. The semitone column gives the direction; the last column gives the size only. These interval symbols are not [`.reascale` labels](reascale_format.md).
+
+## Ascending intervals
 
 | Semitones | Interval Number | Interval Name       | Alt. Shorthand | Descriptive Name           | Whole Tones + Half Tones |
 |-----------|-----------------|---------------------|----------------|----------------------------|--------------------------|
@@ -30,7 +34,7 @@
 | 23        | 14              | Major Fourteenth    | M14            | Octave + major seventh     | 11 + 1                   |
 | 24        | 15              | Perfect Fifteenth   | P15            | Double octave              | 12                       |
 
-## Decreasing one half step at time
+## Descending intervals
 
 | Semitones | Interval Number | Interval Name          | Alt. Shorthand | Descriptive Name             | Whole Tones + Half Tones |
 |-----------|-----------------|------------------------|----------------|------------------------------|--------------------------|

@@ -1,0 +1,9 @@
+# Temporary comparison for the Transpose test in reascale_format.md.
+# Use C as the root for both source and destination.
+2 "Mode 2 - Transpose test"
+0 "A1 - 2.1 sharp labels"    110230450660
+0 "A2 - 2.2 sharp labels"    102204405607
+-1
+0 "B1 - 2.1 sequential"      120340560780
+0 "B2 - 2.2 sequential"      102304506708
+-2

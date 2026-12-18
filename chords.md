@@ -1,6 +1,10 @@
-# Chords
+# Chord formulas and voicings
 
-## Comprehensive Three-Note Chord Classification
+Each example uses C as its root. The interval column counts **semitones from the root**, not gaps between consecutive notes. A voicing can repeat a pitch in another octave, so three notes need not mean three distinct pitch classes. The formulas specify the exact notes shown; some shorthand names vary by style.
+
+To check a chord against a mode, add the offsets to the chord root and ignore octave differences. For example, C7 is C–E–G–B♭ (`0 4 7 10`), all present in C Mode 2.1. See [chords in modes](chords_in_modes.md) and the [interval tables](intervals_table.md).
+
+## Three-note voicings
 
 | Chord Name | Full Name | Notes as Scale Degrees | Intervals from Root | Description |
 |------------|-----------|------------------------|---------------------|-------------|
@@ -25,23 +29,23 @@
 | C7(no5) | Dominant 7th (no 5th) | 1 3 ♭7 | 0 4 10 | Major third and minor seventh. Blues/jazz sound. |
 | C6(no5) | Major 6th (no 5th) | 1 3 6 | 0 4 9 | Major third and major sixth. Bright, jazzy sound. |
 | Cm6(no5) | Minor 6th (no 5th) | 1 ♭3 6 | 0 3 9 | Minor third and major sixth. Complex, jazzy sound. |
-| C(add4) | Add Four | 1 3 4 | 0 4 5 | Major triad with added fourth. Bright but tense. |
-| Cm(add4) | Minor Add Four | 1 ♭3 4 | 0 3 5 | Minor triad with added fourth. Dark but tense. |
-| C(add2) | Add Two | 1 2 3 | 0 2 4 | Major third with added second. Bright, complex sound. |
-| Cm(add2) | Minor Add Two | 1 2 ♭3 | 0 2 3 | Minor third with added second. Dark, complex sound. |
+| C(add4,no5) | Add Four (no 5th) | 1 3 4 | 0 4 5 | Major third and perfect fourth. |
+| Cm(add4,no5) | Minor Add Four (no 5th) | 1 ♭3 4 | 0 3 5 | Minor third and perfect fourth. |
+| C(add2,no5) | Add Two (no 5th) | 1 2 3 | 0 2 4 | Major third with added second. |
+| Cm(add2,no5) | Minor Add Two (no 5th) | 1 2 ♭3 | 0 2 3 | Minor third with added second. |
 | Cquartal | Quartal | 1 4 ♭7 | 0 5 10 | Built on perfect fourths. Modern, ambiguous sound. |
-| Cquintal | Quintal | 1 5 2 | 0 7 2 | Built on perfect fifths. Open, modern sound. |
+| Cquintal | Quintal | 1 5 9 | 0 7 14 | Built on perfect fifths. Open, modern sound. |
 | Ctritone | Tritone | 1 ♯4 ♭7 | 0 6 10 | Contains a tritone and minor seventh. Highly dissonant, unstable sound. |
 
 
-## Comprehensive Four-Note Chord Classification
+## Four- and five-note voicings
 
 | Chord Name | Full Name | Notes as Scale Degrees | Intervals from Root | Description |
 |------------|-----------|------------------------|---------------------|-------------|
 | Cmaj7 | Major Seventh | 1 3 5 7 | 0 4 7 11 | Bright, stable sound. Common in jazz and pop. |
 | C7 | Dominant Seventh | 1 3 5 ♭7 | 0 4 7 10 | Tense, bluesy sound. Wants to resolve. |
 | Cm7 | Minor Seventh | 1 ♭3 5 ♭7 | 0 3 7 10 | Softer, jazzier sound than minor triad. |
-| C°7 | Fully Diminished Seventh | 1 ♭3 ♭5 6 | 0 3 6 9 | Very unstable, symmetric structure. |
+| C°7 | Fully Diminished Seventh | 1 ♭3 ♭5 ♭♭7 | 0 3 6 9 | B𝄫 sounds like A in equal temperament. |
 | Cø7 | Half-Diminished Seventh | 1 ♭3 ♭5 ♭7 | 0 3 6 10 | Darker than minor seventh, common in jazz. |
 | C+7 | Augmented Seventh | 1 3 ♯5 ♭7 | 0 4 8 10 | Tense, exotic sound. Used in jazz and impressionist music. |
 | Cmaj7(♯5) | Major Seventh Sharp Five | 1 3 ♯5 7 | 0 4 8 11 | Bright but tense. Used in jazz and fusion. |
