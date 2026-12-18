@@ -172,11 +172,11 @@ Another option is to number each included note in ascending order. Compare Mode 
 | Sharp-based (this collection) | 1 | 1 | 2 | 3 | 4 | 5 | 6 | 6 | `110230450660` |
 | Sequential (test only) | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | `120340560780` |
 
-Both rows snap to the same eight notes. Sequential labels give each note a unique partner in another eight-note scale. Whether that mapping is musically preferable depends on what you want to preserve.
+Both rows snap to the same eight notes. Sequential labels give each note a unique partner in another sequentially numbered eight-note scale. That does **not** guarantee that REAPER moves every note to its partner.
 
 ## Try it in REAPER: Mode 2.1 → 2.2
 
-The [test file](examples/transpose-mode-2.reascale) contains two pairs of scales. It is separate from the main collection. This is a test procedure, not a report of measured results.
+The [test file](examples/transpose-mode-2.reascale) contains two pairs of scales. It is separate from the main collection. In REAPER 7.86 the sequential pair preserved all eight positions, but that approach did not preserve all nine in Mode 3. See the [measured results and musical examples](transpose_experiments.md).
 
 1. In a scratch project, load the test file in the MIDI Editor. Keep both roots at **C**. Disable any MIDI processing effects and turn off Key Snap while preparing the input.
 2. Enter eight successive notes with MIDI numbers `60 61 63 64 66 67 69 70` (C, C♯, D♯, E, F♯, G, A, A♯). Make an independent, unpooled copy before transposing.

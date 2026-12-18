@@ -177,6 +177,7 @@ Run `python3 validate_scales.py` from the repository root (Python 3.8+, no depen
 
 - [Recording and editing](recording_and_editing.md) — Choose between Input FX and Track FX.
 - [Scale formats](reascale_format.md) — Build a scale by hand and compare two ways to label degrees.
+- [Transpose experiments](transpose_experiments.md) — Why did two different nine-note runs produce the same six pitches in REAPER? Compare the MIDI results and try the test files.
 - [Chords in modes](chords_in_modes.md) — Explore chord suggestions from Lokasenna’s Theory Helper and check them against the scale.
 - [Chord formulas](chords.md) and [interval tables](intervals_table.md) — Translate between degrees and semitones.
 - [Listening guide](usage_and_influences.md) — Compare whole-tone and octatonic passages and explore further listening.

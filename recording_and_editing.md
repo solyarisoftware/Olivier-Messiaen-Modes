@@ -18,6 +18,8 @@ For live playing, put **one** MIDI effect before the instrument. You can still u
 2. Choose a root and a rotation, for example **C → Messiaen Mode 1 → 1.1**. Enable **Key Snap** to constrain pitch edits. Grid snapping controls timing, not pitch.
 3. With C and 1.1, the whole-tone scale contains C, D, E, F♯, G♯ and A♯. Changing the scale does not rewrite existing notes. To adjust recorded notes, select them and look for **Force selected notes in key signature** in the MIDI Editor action list.
 
+To change the mode of an **existing phrase**, use **Transpose notes… → From scale / To scale** on an independent copy. Two successive pitches can land on the same note even when both scales have the same number of degrees. See the [Transpose experiments](transpose_experiments.md) for MIDI examples and a step-by-step test.
+
 ## Playing through a MIDI effect
 
 Choose **one** of the effects below. Arm the track, enable input monitoring and select the correct MIDI input. A second scale filter can change the output of the first one.

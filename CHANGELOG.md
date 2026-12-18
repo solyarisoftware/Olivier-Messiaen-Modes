@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- [Transpose experiments](transpose_experiments.md): measured MIDI results in REAPER 7.86, musical examples, earlier Cockos forum reports and a [test file for Modes 7 and 3](examples/transpose-modes-7-3.reascale). No changes to the main scale definitions.
+
 ## 2026-12-18 — Scale corrections and practical guides
 
 ### Fixed
@@ -21,7 +25,7 @@ Replacing a scale file does not rewrite MIDI notes already recorded in an item.
 
 - [Quick start](README.md) and [recording guide](recording_and_editing.md): choose Key Snap, ReaControlMIDI or JS: MIDI Snap To Key. Compare Block and Remap, and decide whether to record the original or filtered performance.
 - [Scale format guide](reascale_format.md): build a pentatonic scale by hand, convert Mode 6.4 between formats and distinguish pitch membership from degree labels.
-- [Transpose comparison](examples/transpose-mode-2.reascale): four test entries for comparing two numbering conventions in REAPER. The main collection still uses sharp-based labels. The listening test is pending.
+- [Transpose comparison](examples/transpose-mode-2.reascale): four test entries for comparing two numbering conventions in REAPER. The main collection still uses sharp-based labels. See the [subsequent MIDI tests](transpose_experiments.md).
 - [Harp glissandi](harp_glissandi.md): pedal settings, enharmonic unisons and playable examples across the seven modes.
 - [Chord formulas](chords.md), [interval notation](intervals_table.md) and [listening notes](usage_and_influences.md): clarified voicings, corrected examples and separated sourced analyses from suggestions for further study.
 - [Validator](validate_scales.py): run `python3 validate_scales.py` to check the 22 rotations in each format against the seven interval patterns.

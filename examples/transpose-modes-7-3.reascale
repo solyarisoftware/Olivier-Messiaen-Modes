@@ -1,0 +1,9 @@
+# Sequential degree tests. Use C for both roots, +0 octaves.
+2 "Messiaen test 7 and 3"
+0 "7.1 sequential" 12340567890A
+0 "7.2 sequential" 12304567809A
+0 "7.5 sequential" 1234506789A0
+-1
+0 "3.1 sequential" 102340567089
+0 "3.2 sequential" 123045607890
+-2
