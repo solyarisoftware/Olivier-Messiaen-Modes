@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a guided first listen and two-way lookup tables for REAPER presets and Messiaen’s transpositions. The `.reascale` comments now give the correspondence for C. No presets or menu labels changed.
+- Added a [companion guide](docs/README.md) with keyboard exercises, mathematical checks, a reading guide to the treatise and a history of the Cockos discussions.
+
 - [Transpose experiments](transpose_experiments.md): measured MIDI results in REAPER 7.86, musical examples, earlier Cockos forum reports and a [test file for Modes 7 and 3](examples/transpose-modes-7-3.reascale). No changes to the main scale definitions.
 
 ## 2026-12-18 — Scale corrections and practical guides
@@ -32,7 +35,7 @@ Replacing a scale file does not rewrite MIDI notes already recorded in an item.
 
 ## 2026-10-25
 
-- Added the [MIT license](LICENSE).
+- Added the [MIT license](LICENSE.md).
 
 ## 2024-10-04
 

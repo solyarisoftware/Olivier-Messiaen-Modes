@@ -63,7 +63,8 @@ The same thing happened around F♯ and B♭. The events remained separate in ti
 
 The six shared pitches are **C – D – E – F♯ – A♭ – B♭**, the whole-tone scale **C Mode 1.1**. In these two tests, the distinct output pitches were precisely the intersection of the two inputs. This is not a general rule for every pair of scales.
 
-**Try it as a composition exercise.** Play 3.1 ascending, repeat with the measured result, then play the full 3.2 ascending. You can use the whole-tone middle phrase as a bridge: the three repeated pitches become points of emphasis before the line opens out again.
+> [!TIP]
+> **Try it as a composition exercise.** Play 3.1 ascending, repeat with the measured result, then play the full 3.2 ascending. You can use the whole-tone middle phrase as a bridge: the three repeated pitches become points of emphasis before the line opens out again.
 
 ## Does the numbering in a `.reascale` file matter?
 

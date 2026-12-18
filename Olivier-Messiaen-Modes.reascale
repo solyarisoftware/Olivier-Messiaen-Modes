@@ -3,6 +3,12 @@
 # -------------------------------------------------
 # By Giorgio Robino (giorgio.robino@gmail.com),
 # https://github.com/solyarisoftware/Olivier-Messiaen-Modes
+#
+# Preset IDs: mode.rotation. The suffix counts interval patterns, not
+# transpositions. .1 is the reference pattern; .2 rotates it one step left.
+# Roman numerals below give Messiaen's transpositions with REAPER root = C.
+# For each semitone you raise the root, advance one numeral, wrapping to I
+# after the last distinct transposition. See README.md for all roots.
 
 # ----------
 # FIRST MODE 
@@ -10,7 +16,8 @@
 # Intervals in Semitones: 2, 2, 2, 2, 2, 2 
 # Number of Notes: 6 
 # Number of Transpositions: 2 
-# Number of Modes (Shifts): 1 
+# Distinct interval rotations: 1
+# Transposition at root C: 1.1 = I
 # Description: Whole-tone scale.
 
 2 "Messiaen Mode 1"
@@ -25,7 +32,8 @@
 # Intervals in Semitones: 1, 2, 1, 2, 1, 2, 1, 2 
 # Number of Notes: 8 
 # Number of Transpositions: 3 
-# Number of Modes (Shifts): 2 
+# Distinct interval rotations: 2
+# Transpositions at root C: 2.1 = I, 2.2 = III
 # Description: Octatonic, diminished, whole-half, or half-whole scale. 
 
 2 "Messiaen Mode 2"
@@ -42,8 +50,9 @@
 # Intervals in Semitones: 2, 1, 1, 2, 1, 1, 2, 1, 1 
 # Number of Notes: 9 
 # Number of Transpositions: 4 
-# Number of Modes (Shifts): 3 
-# Description: 
+# Distinct interval rotations: 3
+# Transpositions at root C: 3.1 = I, 3.2 = III, 3.3 = II
+# Description: Three groups of a whole step and two half steps.
 
 2 "Messiaen Mode 3"
 
@@ -61,7 +70,8 @@
 # Intervals in Semitones: 1, 1, 3, 1, 1, 1, 3, 1 
 # Number of Notes: 8 
 # Number of Transpositions: 6 
-# Number of Modes (Shifts): 4 
+# Distinct interval rotations: 4
+# Transpositions at root C: 4.1 = I, 4.2 = VI, 4.3 = V, 4.4 = II
 # Description: Contains semitones and minor thirds.
 
 2 "Messiaen Mode 4"
@@ -82,7 +92,8 @@
 # Intervals in Semitones: 1, 4, 1, 1, 4, 1 
 # Number of Notes: 6 
 # Number of Transpositions: 6 
-# Number of Modes (Shifts): 3 
+# Distinct interval rotations: 3
+# Transpositions at root C: 5.1 = I, 5.2 = VI, 5.3 = II
 # Description: Contains semitones and major thirds.
 
 2 "Messiaen Mode 5"
@@ -101,7 +112,8 @@
 # Intervals in Semitones: 2, 2, 1, 1, 2, 2, 1, 1 
 # Number of Notes: 8 
 # Number of Transpositions: 6 
-# Number of Modes (Shifts): 4 
+# Distinct interval rotations: 4
+# Transpositions at root C: 6.1 = I, 6.2 = V, 6.3 = III, 6.4 = II
 # Description: Contains tones and semitones.
 
 2 "Messiaen Mode 6"
@@ -122,8 +134,9 @@
 # Intervals in Semitones: 1, 1, 1, 2, 1, 1, 1, 1, 2, 1 
 # Number of Notes: 10 
 # Number of Transpositions: 6 
-# Number of Modes (Shifts): 5 
-# Description: Contains semitones and tones. Most complex pattern.
+# Distinct interval rotations: 5
+# Transpositions at root C: 7.1 = I, 7.2 = VI, 7.3 = V, 7.4 = IV, 7.5 = II
+# Description: Omits two notes a tritone apart from the chromatic scale.
 
 2 "Messiaen Mode 7"
 

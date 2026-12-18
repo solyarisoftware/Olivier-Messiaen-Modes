@@ -37,7 +37,10 @@ The effect reads `Data/ix_scales`, not the `.reascale` file. [Compare the two fo
 
 ### Why do two different keys play the same pitch?
 
-The screenshot above shows **Remap**. If you want out-of-scale keys to stay silent, change **Mode** to **Block**. You don't need to edit the scale file. Disable any earlier **Snap to scale** effect: once a note has been remapped to an allowed pitch, Block cannot tell which key you pressed.
+The screenshot above shows **Remap**. If you want out-of-scale keys to stay silent, change **Mode** to **Block**. You don't need to edit the scale file.
+
+> [!IMPORTANT]
+> Disable any earlier **Snap to scale** effect: once a note has been remapped to an allowed pitch, Block cannot tell which key you pressed.
 
 Try **C → 2.1** (octatonic). Play these keys one at a time, releasing each before the next. The table shows the expected attacks for the bundled [IX effect](https://github.com/IXix/JSFX/blob/master/Effects/MIDI/MIDI_KeySnap.jsfx). A dash means no new note sounds.
 
